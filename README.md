@@ -1,10 +1,7 @@
-# Flake. 🥐
+# Flake. 
 
 A bakery ordering app built with **Flutter** and **Cloud Firestore**. Customers browse the menu, fill a cart and place delivery or pickup orders. An admin panel manages the products.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
 
 ## Features
 
